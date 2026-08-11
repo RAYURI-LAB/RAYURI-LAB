@@ -2,7 +2,7 @@
 
 ### Frontend Developer · Vue 3 · MES · Manufacturing Solution
 
-안녕하세요, **RA YURI**입니다.
+안녕하세요, **라유리**입니다.
 
 제조 현장의 복잡한 업무를
 조금 더 쉽고 편하게 사용할 수 있는 **UI로 만드는 개발자**입니다.
