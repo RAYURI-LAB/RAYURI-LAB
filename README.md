@@ -156,6 +156,6 @@ Vue 3를 기반으로 MES 업무 화면을 개발하고,
 
 <br>
 
-[![VIEW PORTFOLIO](https://img.shields.io/badge/VIEW_PORTFOLIO-24292F?style=for-the-badge\&logo=googlechrome\&logoColor=white)](https://github.com/RAYURI-LAB/yuri-portfolio)
+[![VIEW PORTFOLIO](https://img.shields.io/badge/VIEW_PORTFOLIO-24292F?style=for-the-badge\&logo=googlechrome\&logoColor=white)](https://yurira-portfolio.vercel.app)
 
 <br>
