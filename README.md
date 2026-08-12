@@ -13,7 +13,7 @@ Vue 3를 기반으로 MES 업무 화면을 개발하고,
 `frontend` · `ui` · `manufacturing` · `mes`
 
 [![GitHub](https://img.shields.io/badge/GitHub-RAYURI--LAB-24292F?style=flat-square\&logo=github\&logoColor=white)](https://github.com/RAYURI-LAB)
-[![Portfolio](https://img.shields.io/badge/Portfolio-7C7C7C?style=flat-square\&logo=googlechrome\&logoColor=white)](https://github.com/RAYURI-LAB/yuri-portfolio)
+[![Portfolio](https://img.shields.io/badge/Portfolio-7C7C7C?style=flat-square\&logo=googlechrome\&logoColor=white)](https://yurira-portfolio.vercel.app)
 
 <br>
 
